@@ -215,7 +215,7 @@ export default function LocalSignalBar({
           exploration. It is not an official emergency alert service.
         </p>
         <p className="text-[9px] leading-tight whitespace-nowrap">
-          Copyright © 2026 John Zhou. Licensed under Apache 2.0.
+          Copyright © 2026 John Zhou. Licensed under MIT.
         </p>
       </div>
     </footer>

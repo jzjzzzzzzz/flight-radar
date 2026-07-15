@@ -277,7 +277,7 @@ export default function Home() {
               <strong>Disclaimer:</strong> Planet Pulse uses satellite and public environmental data for awareness and exploration. It is not an official emergency alert service.
             </div>
             <div style={{ marginBottom: 20, padding: "0 4px", fontSize: 11, color: "var(--color-text-muted)", lineHeight: 1.6, textAlign: "center" }}>
-              Copyright © 2026 <strong style={{ color: "var(--color-text-secondary)" }}>John Zhou</strong>. Licensed under the <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-location)", textDecoration: "underline" }}>Apache License 2.0</a>.
+              Copyright © 2026 <strong style={{ color: "var(--color-text-secondary)" }}>John Zhou</strong>. Licensed under the <a href="https://opensource.org/license/mit" target="_blank" rel="noopener noreferrer" style={{ color: "var(--color-location)", textDecoration: "underline" }}>MIT License</a>.
             </div>
             <button onClick={() => setShowInfo(false)} style={{ width: "100%", padding: "10px 0", background: "var(--color-location)", color: "#fff", border: "none", borderRadius: 8, fontSize: 14, fontWeight: 600, cursor: "pointer" }}>Close</button>
           </div>

@@ -2,10 +2,10 @@
 
 > **See what Earth is signaling now.**
 
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue)](https://www.typescriptlang.org/)
-[![CI](https://github.com/jzjzzzzzzz/PlanetPulse/actions/workflows/ci.yml/badge.svg)](https://github.com/jzjzzzzzzz/PlanetPulse/actions/workflows/ci.yml)
+[![CI](https://github.com/jzjzzzzzzz/flight-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/jzjzzzzzzz/flight-radar/actions/workflows/ci.yml)
 
 **Live Demo:** [planet-pulse-eta.vercel.app](https://planet-pulse-eta.vercel.app)
 **Video Demo:** [YouTube - Planet Pulse Walkthrough](https://youtu.be/RFy7bojIiLs)
@@ -314,6 +314,6 @@ Tests cover: EONET category normalization, geometry selection, coordinate valida
 
 Copyright © 2026 **John Zhou**
 
-This project is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the full text.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
 
-You may freely use, modify, and distribute this software under the terms of the Apache 2.0 license. Attribution is appreciated.
+You may freely use, modify, and distribute this software under the terms of the MIT License. Attribution is appreciated.
